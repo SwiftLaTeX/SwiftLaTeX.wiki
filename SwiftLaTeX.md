@@ -20,7 +20,13 @@ SwiftLaTeX is designed to only access top-level directories "\swiftlatex_*" in y
 SwiftLaTeX is designed to only access top-level directories "app folder/swiftlatex_*" in your drive or shared with you, and make sure you have at any time full access to your projects in Dropbox. SwiftLaTeX cannot see any files not created by SwiftLaTeX itself. 
 
 ## Create A New Project
-SwiftLaTeX provides a project management interface, where you can create an empty project, upload a zipped project, or import a template project.
+SwiftLaTeX provides a project management interface, where you can
+1. create an empty project, 
+2. upload a zipped project,
+3. import a template project.
+4. download a project 
+5. remove a project
+6. rename a project
 
 ![Project](https://i.ibb.co/G700Brh/www-swiftlatex-com-project-1.png)
 
