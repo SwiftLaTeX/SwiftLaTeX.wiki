@@ -36,6 +36,13 @@ SwiftLaTeX has a powerful editor user interface.
 
 ![Project](https://i.ibb.co/hWD4XXV/www-swiftlatex-com-editor-p-r12-Pwk-Af-CN7q7-NKa-i-Pad-Pro.png)
 
+### File Manager
+On the leftmost column, we present a file manager. You can upload your project source files, images and fonts here.
+The file manager also indicates which source files have been opened.
+
+### Source Code Editing 
+On the middle column, we present a source code editor.
+
 ### WYSIWYG Editing
 On the rightmost column, we present a WYSIWYG editor.
 You click into a print-ready document and make the change you intend to do, and it is print-ready again. The true WYSIWYG feature of SwiftLaTeX is defined in our paper:
