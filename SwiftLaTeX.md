@@ -21,6 +21,7 @@ SwiftLaTeX is designed to only access top-level directories "app folder/swiftlat
 
 ## Create A New Project
 SwiftLaTeX provides a project management interface, where you can create an empty project, upload a zipped project, or import a template project.
+
 ![Project](https://i.ibb.co/G700Brh/www-swiftlatex-com-project-1.png)
 
 
