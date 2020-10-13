@@ -12,8 +12,10 @@ SwiftLaTeX currently supports Google Drive and DropBox.
 Optionally, you may use the storage service hosted by our development team. We use passwordless login, where we will send a login link to you.
 
 ### Google Drive Permissions
-Google offers only specific levels of permission requests. SwiftLaTeX is designed to only access top-level directories "\swiftlatex_*" in your drive or shared with you, and make sure you have at any time full access to your projects in Google drive. SwiftLaTeX cannot see any files not created by SwiftLaTeX itself. 
+SwiftLaTeX is designed to only access top-level directories "\swiftlatex_*" in your drive or shared with you, and make sure you have at any time full access to your projects in Google drive. SwiftLaTeX cannot see any files not created by SwiftLaTeX itself. 
 
+### Dropbox Permission
+SwiftLaTeX is designed to only access top-level directories "app folder/swiftlatex_*" in your drive or shared with you, and make sure you have at any time full access to your projects in Dropbox. SwiftLaTeX cannot see any files not created by SwiftLaTeX itself. 
 
 ## Editing 
 You click into a print-ready document and make the change you intend to do, and it is print-ready again. The true WYSIWYG feature of SwiftLaTeX is defined in our paper:
