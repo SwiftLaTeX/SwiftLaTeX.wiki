@@ -4,5 +4,16 @@ SwiftLaTeX is a Web-browser based editor to create PDF documents such as reports
 
 # Basic Usage
 
+## Create an account 
+SwiftLaTeX server does not have keep any info about user accounts and files.
+Instead, we rely on existing cloud infrastructures, including open authentication (OAuth) and Cloud Storage to save your project info and files. 
+To start using SwiftLaTeX, simply goto https://www.swiftlatex.com/ and click the signin button. 
+SwiftLaTeX currently supports Google Drive and DropBox.
+
+
+## Editing 
+You click into a print-ready document and make the change you intend to do, and it is print-ready again. The true WYSIWYG feature of SwiftLaTeX is defined in our paper:
+
+Elliott Wen and Gerald Weber. 2018. SwiftLaTeX: Exploring Web-based True WYSIWYG Editing for Digital Publishing. In Proceedings of the ACM Symposium on Document Engineering 2018 (DocEng '18). ACM, New York, NY, USA, Article 8, 10 pages. DOI: 10.1145/3209280.3209522 (Student Best Paper Award at DocEng 2018).
 
 # Advanced Usage
