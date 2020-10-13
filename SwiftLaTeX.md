@@ -11,6 +11,8 @@ To start using SwiftLaTeX, simply goto https://www.swiftlatex.com/signin and cli
 SwiftLaTeX currently supports Google Drive and DropBox.
 Optionally, you may use the storage service hosted by our development team. We use passwordless login, where we will send a login link to you.
 
+![Login](https://i.ibb.co/c8br9G0/www-swiftlatex-com-signin-1.png)
+
 ### Google Drive Permissions
 SwiftLaTeX is designed to only access top-level directories "\swiftlatex_*" in your drive or shared with you, and make sure you have at any time full access to your projects in Google drive. SwiftLaTeX cannot see any files not created by SwiftLaTeX itself. 
 
