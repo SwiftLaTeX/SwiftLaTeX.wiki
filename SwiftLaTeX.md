@@ -31,7 +31,13 @@ SwiftLaTeX provides a project management interface, where you can
 ![Project](https://i.ibb.co/G700Brh/www-swiftlatex-com-project-1.png)
 
 
-## Editing 
+## Editing a project.
+SwiftLaTeX has a powerful editor user interface.
+
+![Project](https://i.ibb.co/hWD4XXV/www-swiftlatex-com-editor-p-r12-Pwk-Af-CN7q7-NKa-i-Pad-Pro.png)
+
+### WYSIWYG Editing
+On the rightmost column, we present a WYSIWYG editor.
 You click into a print-ready document and make the change you intend to do, and it is print-ready again. The true WYSIWYG feature of SwiftLaTeX is defined in our paper:
 
 Elliott Wen and Gerald Weber. 2018. SwiftLaTeX: Exploring Web-based True WYSIWYG Editing for Digital Publishing. In Proceedings of the ACM Symposium on Document Engineering 2018 (DocEng '18). ACM, New York, NY, USA, Article 8, 10 pages. DOI: 10.1145/3209280.3209522 (Student Best Paper Award at DocEng 2018).
