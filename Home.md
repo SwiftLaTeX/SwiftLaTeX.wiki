@@ -47,12 +47,12 @@ To select a file as a main file, right click the file and select `Set as an entr
 
 ### Source Code Editing 
 On the middle column, we present a source code editor. The editor supports a wide range of shortcut keys. 
-Ctrl + A: Select all texts in a window.
-Ctrl + C: Copy selected text.
-Ctrl + V: Paste selected text.
-Ctrl + Z: Undo previous action.
-Ctrl + Y: Redo action.
-Ctrl + F: Find/Replace
+1. Ctrl + A: Select all texts in a window.
+2. Ctrl + C: Copy selected text.
+3. Ctrl + V: Paste selected text.
+4. Ctrl + Z: Undo previous action.
+5. Ctrl + Y: Redo action.
+6. Ctrl + F: Find/Replace
 
 ### WYSIWYG Editing
 On the rightmost column, we present a WYSIWYG editor.
