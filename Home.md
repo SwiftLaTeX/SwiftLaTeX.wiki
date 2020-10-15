@@ -46,7 +46,13 @@ For the main file, it should have an .tex suffix and locate in the top directory
 To select a file as a main file, right click the file and select `Set as an entrypoint`.
 
 ### Source Code Editing 
-On the middle column, we present a source code editor.
+On the middle column, we present a source code editor. The editor supports a wide range of shortcut keys. 
+Ctrl + A: Select all texts in a window.
+Ctrl + C: Copy selected text.
+Ctrl + V: Paste selected text.
+Ctrl + Z: Undo previous action.
+Ctrl + Y: Redo action.
+Ctrl + F: Find/Replace
 
 ### WYSIWYG Editing
 On the rightmost column, we present a WYSIWYG editor.
