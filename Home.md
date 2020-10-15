@@ -40,6 +40,10 @@ SwiftLaTeX has a powerful editor user interface.
 On the leftmost column, we present a file manager. You can upload your project source files, images and fonts here.
 The file manager also indicates which source files have been opened.
 
+#### Select a main project file. For every project, we need a main file, which our LaTeX engine can use it as an entry point. 
+For the main file, it should have an .tex suffix and locate in the top directory.
+To select a file as a main file, right click the file and select `Set as an entrypoint`.
+
 ### Source Code Editing 
 On the middle column, we present a source code editor.
 
