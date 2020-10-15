@@ -60,4 +60,7 @@ You click into a print-ready document and make the change you intend to do, and 
 
 Elliott Wen and Gerald Weber. 2018. SwiftLaTeX: Exploring Web-based True WYSIWYG Editing for Digital Publishing. In Proceedings of the ACM Symposium on Document Engineering 2018 (DocEng '18). ACM, New York, NY, USA, Article 8, 10 pages. DOI: 10.1145/3209280.3209522 (Student Best Paper Award at DocEng 2018).
 
-# Advanced Usage
+# Project Compilation
+
+## Reference 
+Our system may not build the bibtex when a user just starts the editing a project. Only after a few edit, the reference bib file will be detected and processed by our system. If the reference is important to you, you can trigger manual compilation by using the button on the status bar. 
